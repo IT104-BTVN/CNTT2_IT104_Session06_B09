@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Áo Tốt Nghiệp Hoa Phượng - Thuê áo cử nhân</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header>
+      <p class="site-name">Áo Tốt Nghiệp Hoa Phượng</p>
+      <nav>
+        <a href="#bang-gia">Bảng giá</a>
+        <a href="#dat-lich">Đặt lịch thử áo</a>
+        <a href="#cam-nhan">Cảm nhận</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1 class="hero-title">Thuê trọn bộ áo cử nhân cho ngày tốt nghiệp</h1>
+        <p class="hero-subtitle">Áo, mũ, khăn theo màu khoa, giặt hấp sẵn. Thử miễn phí tại tiệm trước ngày lễ.</p>
+        <p>
+          <a href="#dat-lich" class="btn btn-primary">Đặt lịch thử áo</a>
+          <a href="#bang-gia" class="btn btn-secondary">Xem bảng giá</a>
+        </p>
+      </section>
+
+      <section id="bang-gia">
+        <h2>Bảng giá thuê</h2>
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th>Gói thuê</th>
+              <th>Gồm</th>
+              <th>Giá 3 ngày</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Gói cơ bản</td>
+              <td>Áo và mũ</td>
+              <td class="price">120.000 đồng</td>
+            </tr>
+            <tr>
+              <td>Gói đủ bộ</td>
+              <td>Áo, mũ, khăn màu khoa</td>
+              <td class="price">160.000 đồng</td>
+            </tr>
+            <tr>
+              <td>Gói nhóm 5 bạn</td>
+              <td>5 bộ đủ, giảm 10%</td>
+              <td class="price">720.000 đồng</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">Đặt cọc 200.000 đồng mỗi bộ, trả lại khi trả áo.</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section id="dat-lich">
+        <h2>Đặt lịch thử áo</h2>
+        <p>Chọn ngày ghé tiệm, tiệm giữ sẵn áo đúng cỡ cho bạn thử.</p>
+        <form action="/dat-lich-thu" method="post">
+          <p>
+            <label for="ho-ten">Họ tên</label>
+            <input type="text" id="ho-ten" name="ho_ten" required>
+          </p>
+          <p>
+            <label for="so-dien-thoai">Số điện thoại</label>
+            <input type="tel" id="so-dien-thoai" name="so_dien_thoai" pattern="0[0-9]{9}" placeholder="0912345678" required>
+          </p>
+          <p>
+            <label for="ngay-thu">Ngày thử áo</label>
+            <input type="date" id="ngay-thu" name="ngay_thu" required>
+          </p>
+          <p>
+            <label for="co-ao">Cỡ áo</label>
+            <select id="co-ao" name="co_ao">
+              <option value="s">S</option>
+              <option value="m">M</option>
+              <option value="l">L</option>
+              <option value="xl">XL</option>
+            </select>
+          </p>
+          <p>
+            <button type="submit" class="btn btn-primary">Gửi lịch hẹn</button>
+          </p>
+        </form>
+      </section>
+
+      <section id="cam-nhan">
+        <h2>Cảm nhận của khóa trước</h2>
+        <blockquote class="quote-card">
+          <p>Cả lớp 32 bạn thuê ở tiệm, áo nào cũng thẳng nếp, khăn đúng màu khoa. Chụp ảnh kỷ yếu không phải chỉnh gì.</p>
+        </blockquote>
+        <p class="quote-author">Mạc Thùy Dung, cựu sinh viên ngành Sư phạm Toán</p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Tiệm mở cửa từ 8 giờ đến 20 giờ mỗi ngày. Mùa lễ tốt nghiệp nhận đặt trước 30 ngày.</p>
+    </footer>
+  </body>
+</html>

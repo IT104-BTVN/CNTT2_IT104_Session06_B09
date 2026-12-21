@@ -1,0 +1,29 @@
+Tên trang trên tab: Áo Tốt Nghiệp Hoa Phượng - Thuê áo cử nhân
+
+== Phần đầu trang ==
+Tên tiệm: Áo Tốt Nghiệp Hoa Phượng
+Thanh điều hướng, ba liên kết: Bảng giá | Đặt lịch thử áo | Cảm nhận
+
+== Khối tiêu đề lớn ==
+Tiêu đề: Thuê trọn bộ áo cử nhân cho ngày tốt nghiệp
+Câu dẫn: Áo, mũ, khăn theo màu khoa, giặt hấp sẵn. Thử miễn phí tại tiệm trước ngày lễ.
+Nút chính: Đặt lịch thử áo  (tới mục Đặt lịch thử áo)
+Nút phụ: Xem bảng giá  (tới mục Bảng giá thuê)
+
+== Mục "Bảng giá thuê" ==
+Bảng ba cột: Gói thuê | Gồm | Giá 3 ngày
+Gói cơ bản | Áo và mũ | 120.000 đồng
+Gói đủ bộ | Áo, mũ, khăn màu khoa | 160.000 đồng
+Gói nhóm 5 bạn | 5 bộ đủ, giảm 10% | 720.000 đồng
+Ghi chú của cả bảng: Đặt cọc 200.000 đồng mỗi bộ, trả lại khi trả áo.
+
+== Mục "Đặt lịch thử áo" ==
+Câu dẫn: Chọn ngày ghé tiệm, tiệm giữ sẵn áo đúng cỡ cho bạn thử.
+(Biểu mẫu: xem bảng các ô trong đề bài.)
+
+== Mục "Cảm nhận của khóa trước" ==
+Câu trích: Cả lớp 32 bạn thuê ở tiệm, áo nào cũng thẳng nếp, khăn đúng màu khoa. Chụp ảnh kỷ yếu không phải chỉnh gì.
+Người nói: Mạc Thùy Dung, cựu sinh viên ngành Sư phạm Toán
+
+== Chân trang ==
+Tiệm mở cửa từ 8 giờ đến 20 giờ mỗi ngày. Mùa lễ tốt nghiệp nhận đặt trước 30 ngày.
